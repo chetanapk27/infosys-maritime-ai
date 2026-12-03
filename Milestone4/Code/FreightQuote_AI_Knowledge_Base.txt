@@ -1,0 +1,796 @@
+FREIGHTQUOTE AI — FREIGHT DOMAIN KNOWLEDGE BASE Version 1.0 | For RAG
+knowledge-base ingestion
+
+PURPOSE AND SCOPE This reference document provides introductory
+information for freight-domain question answering. It covers Incoterms,
+customs and HS codes, shipping documents, containers and cargo, freight
+rates, demurrage and detention, ports, weather and route risk, marine
+insurance, trade finance, and common freight-platform concepts.
+
+Important limitations: - This is general educational information, not
+legal, customs, tax, insurance, or financial advice. - Requirements vary
+by country, carrier, port, contract, commodity, and date. Verify
+operational decisions with the relevant authority or provider. -
+Incoterms® 2020 is the latest published ICC edition as of this
+document’s preparation. Confirm the edition specified in each
+contract. - This document contains no live freight rates, carrier
+schedules, shipment records, customer data, or current port
+conditions. - Section 11 gives generic platform definitions. It does not
+prove that a particular FreightQuote AI feature is enabled in a
+deployment.
+
+============================================================ 1.
+INCOTERMS ============================================================
+
+What are Incoterms? Incoterms are trade terms published by the
+International Chamber of Commerce (ICC). They define key buyer and
+seller responsibilities for delivery, transfer of risk, allocation of
+certain costs, and transport or export/import formalities. They do not
+by themselves determine ownership transfer or payment terms.
+
+The 11 Incoterms 2020 rules: EXW Ex Works; FCA Free Carrier; CPT
+Carriage Paid To; CIP Carriage and Insurance Paid To; DAP Delivered at
+Place; DPU Delivered at Place Unloaded; DDP Delivered Duty Paid; FAS
+Free Alongside Ship; FOB Free on Board; CFR Cost and Freight; CIF Cost,
+Insurance and Freight.
+
+EXW — Ex Works The seller makes goods available at the named place,
+usually its premises. The buyer generally arranges collection, main
+transport, and export/import formalities. EXW places substantial
+responsibility on the buyer. FCA may be more appropriate when the seller
+is expected to handle export clearance.
+
+FCA — Free Carrier The seller delivers goods to the carrier or another
+person nominated by the buyer at the named place. The seller handles
+export clearance where applicable. FCA can be used for any mode and is
+commonly suitable for containerized shipments.
+
+CPT — Carriage Paid To The seller pays carriage to the named
+destination, but risk transfers when goods are handed to the first
+carrier. The place where risk transfers differs from the destination to
+which carriage is paid.
+
+CIP — Carriage and Insurance Paid To CIP is similar to CPT, but the
+seller also obtains cargo insurance for the buyer’s risk during
+carriage. It can be used for any mode. Incoterms 2020 generally requires
+a higher level of insurance cover for CIP than for CIF.
+
+DAP — Delivered at Place The seller delivers when goods are placed at
+the buyer’s disposal on the arriving means of transport, ready for
+unloading at the named destination. The buyer generally handles
+unloading and import clearance, including duties and taxes.
+
+DPU — Delivered at Place Unloaded The seller delivers after unloading
+goods at the named destination. DPU is the Incoterms rule that
+specifically requires the seller to unload at destination. The buyer
+generally handles import clearance.
+
+DDP — Delivered Duty Paid The seller delivers to the named destination
+and handles export and import formalities, including applicable duties
+and taxes. It places substantial obligations on the seller; the seller
+should confirm it can legally and practically complete import clearance.
+
+FAS — Free Alongside Ship The seller delivers goods alongside the vessel
+at the named port of shipment. FAS is for sea and inland-waterway
+transport. The buyer arranges loading onto the vessel and main carriage.
+
+FOB — Free on Board FOB is for sea and inland-waterway transport. The
+seller delivers goods on board the vessel nominated by the buyer at the
+named port of shipment. Risk transfers when goods are on board. The
+buyer generally arranges and pays for main sea carriage. For
+containerized cargo delivered to a terminal before loading, FCA is often
+more appropriate.
+
+CFR — Cost and Freight The seller delivers goods on board the vessel and
+pays cost and freight to the named destination port. Risk transfers when
+goods are on board at the shipment port. Unlike CIF, CFR does not
+require the seller to obtain insurance for the buyer.
+
+CIF — Cost, Insurance and Freight The seller delivers goods on board the
+vessel and pays cost and freight to the named destination port. The
+seller also obtains the insurance required by the rule. Risk transfers
+when goods are on board at the shipment port, not on arrival at
+destination.
+
+FOB versus CIF Under both rules, risk transfers on board the vessel at
+the shipment port. Under FOB, the buyer generally arranges and pays main
+carriage and any desired insurance. Under CIF, the seller arranges and
+pays freight to the named destination port and obtains the required
+insurance, although risk has already transferred at shipment.
+
+Who pays freight under EXW? The buyer generally arranges and pays
+transport from the named place under EXW, subject to the contract.
+
+Who pays freight under DDP? The seller generally arranges and pays
+carriage to the named destination and handles import clearance, duties,
+and taxes under DDP, subject to the rule and contract.
+
+Why specify the named place or port? It identifies where delivery
+occurs, where risk transfers, and/or where costs are allocated. State
+the exact named place or port and edition, for example: FCA [named
+place], Incoterms 2020.
+
+============================================================ 2. CUSTOMS
+AND HS CODES
+============================================================
+
+What is an HS code? The Harmonized System (HS) is an international
+product-classification nomenclature maintained by the World Customs
+Organization. Its standardized international code structure has six
+digits. Countries may add further digits for national tariff and
+statistical purposes.
+
+Why are HS codes important? They help customs authorities classify goods
+consistently. They are used for customs duties and taxes, import/export
+declarations, trade statistics, and identifying restrictions or
+controls.
+
+How do I identify the correct HS code? Identify the product’s material,
+composition, function, design, and intended use. Review HS headings and
+legal notes, apply the General Rules for Interpretation, and check the
+importing or exporting country’s national tariff schedule. Seek a
+customs classification ruling where appropriate. Do not select a code
+based only on an informal product name.
+
+What happens if an incorrect HS code is declared? Possible consequences
+include reassessment of duties and taxes, penalties, inspections,
+shipment delays, or amended declarations. Outcomes depend on local law
+and the circumstances.
+
+What is customs clearance? Customs clearance is the process of
+submitting required information and documents, completing customs
+checks, paying applicable duties and taxes, and obtaining permission for
+goods to be imported or exported.
+
+What information may be required? Depending on the country and shipment:
+commercial invoice, packing list, transport document, HS code, customs
+declaration, origin information, permits or certificates, value,
+quantity, and importer/exporter details.
+
+What is customs valuation? Customs valuation determines the value of
+imported goods for calculating customs duties and related charges. The
+applicable method is governed by the importing country’s law and
+relevant international commitments.
+
+What is country of origin? Country of origin generally means the country
+where goods were wholly obtained or where they underwent the substantial
+transformation defined by applicable origin rules. It is not necessarily
+the country from which goods were shipped.
+
+What is a preferential tariff? A preferential tariff is a reduced or
+zero duty rate available when goods meet the origin requirements of a
+trade agreement or preference scheme and required proof of origin is
+provided.
+
+============================================================ 3. SHIPPING
+DOCUMENTS ============================================================
+
+What is a Bill of Lading (B/L)? A Bill of Lading is a key sea-transport
+document. Depending on its form and applicable law, it can serve as a
+cargo receipt, evidence of the contract of carriage, and a document of
+title.
+
+What is an Air Waybill (AWB)? An Air Waybill records details of an air
+cargo shipment and evidences the contract of carriage. It is generally
+non-negotiable and is not a document of title in the same way as a
+negotiable ocean Bill of Lading.
+
+Bill of Lading versus Air Waybill A B/L is used for sea transport and
+may be negotiable or function as a document of title depending on its
+form. An AWB is used for air transport and is generally non-negotiable.
+Both contain shipment and carriage information.
+
+What is a commercial invoice? A commercial invoice is prepared by the
+seller and describes the goods sold, their value, the buyer and seller,
+sale terms, and transaction details. Customs authorities use it as a key
+source for import/export processing and valuation.
+
+What is a packing list? A packing list describes how goods are packed.
+It may show package count, marks and numbers, dimensions, gross and net
+weight, and package contents. It helps carriers, customs officials, and
+receivers check cargo.
+
+What is a Certificate of Origin? A Certificate of Origin (COO) certifies
+the country of origin of goods under applicable origin rules. It may be
+required by customs or requested by a buyer or bank. Issuing and
+acceptance requirements vary.
+
+What are shipping instructions? Shipping instructions provide the
+carrier or freight forwarder with information needed to prepare
+transport documents and arrange shipment. They may include shipper and
+consignee, cargo description, package count, weight, marks, and
+destination.
+
+What is a delivery order? A delivery order is an instruction or
+authorization used in the cargo-release process, commonly issued by a
+carrier or agent after required conditions are met. The process varies
+by port, carrier, and document type.
+
+Why must shipping documents be consistent? Inconsistent cargo
+descriptions, quantities, weights, parties, origin details, or shipment
+references can cause customs queries, amendments, payment delays, or
+cargo-release delays. Check documents against the purchase order and
+actual cargo.
+
+============================================================ 4.
+CONTAINERS AND CARGO
+============================================================
+
+What is FCL? FCL means Full Container Load. One shipper generally books
+use of an entire container for its cargo. The container need not be
+physically full; the term describes the booking arrangement.
+
+What is LCL? LCL means Less than Container Load. Cargo from multiple
+shippers is consolidated into one container. It can suit smaller
+shipments but may involve consolidation/deconsolidation handling, extra
+time, and additional fees.
+
+FCL versus LCL FCL is a container booking for one shipper’s cargo. LCL
+combines cargo from multiple shippers. FCL can reduce handling of an
+individual shipment and suit larger volumes. LCL can suit smaller
+volumes, but total cost depends on minimum charges, handling fees,
+volume, weight, and route.
+
+What is a dry container? A standard enclosed container for general cargo
+that does not require temperature control. Common lengths include 20
+feet and 40 feet, subject to equipment specifications and availability.
+
+What is a reefer container? A refrigerated container with
+temperature-control equipment. It is used for cargo requiring controlled
+temperature, such as certain food products or pharmaceuticals. Required
+temperature and handling conditions must be specified.
+
+What is an open-top container? A container with a removable or
+convertible roof arrangement, used for cargo difficult to load through
+standard doors, such as some tall or heavy items.
+
+What is a flat-rack container? A container with end walls and no fixed
+side walls or roof in the usual configuration. It can carry heavy, wide,
+or oversized cargo that cannot fit in a standard container, subject to
+dimension and lashing limits.
+
+Which container is suitable for oversized cargo? A flat-rack or open-top
+container may be suitable depending on dimensions, weight, loading
+method, and securing requirements. A carrier or project-cargo specialist
+should confirm equipment and route suitability.
+
+What is breakbulk cargo? Cargo transported as individual pieces or units
+rather than in standard shipping containers. Examples can include
+machinery, steel products, and large packaged items.
+
+What is dangerous goods cargo? Dangerous goods are substances or
+articles presenting risks during transport and regulated under
+applicable modal rules, such as the IMDG Code for sea transport and
+relevant air-transport rules. Classification, packaging, marking,
+documentation, and handling requirements must be checked before
+shipment.
+
+============================================================ 5. FREIGHT
+RATES AND SURCHARGES
+============================================================
+
+What is a freight rate? The price charged by a carrier or transport
+provider to move cargo between specified locations under stated service
+conditions. It may be quoted per container, weight, volume, shipment, or
+another unit.
+
+What factors affect international freight rates? Origin and destination,
+transport mode, route and distance, cargo weight and dimensions,
+container type, capacity, demand, fuel prices, seasonality, equipment
+availability, port congestion, security conditions, and surcharges.
+
+Why do freight rates change frequently? Rates can change because of
+supply and demand, vessel or aircraft capacity, fuel costs, route
+disruption, seasonality, port conditions, equipment shortages, carrier
+pricing policies, and surcharges. A quote should state its validity
+period and included services.
+
+What is a freight surcharge? An additional charge applied to a freight
+service to cover a specified cost or risk not fully included in the base
+rate. Examples include fuel-related, security, peak-season, congestion,
+or equipment-related charges. Names and calculations vary.
+
+What is BAF? BAF commonly means Bunker Adjustment Factor. It is a
+fuel-related surcharge used in some shipping contracts or rate
+structures to reflect changes in marine fuel costs. Its use and
+calculation depend on carrier, contract, and trade lane.
+
+What is CAF? CAF commonly means Currency Adjustment Factor. It is a
+surcharge that may account for currency exchange-rate movements
+affecting costs or revenue. Its use and calculation depend on the
+carrier or contract.
+
+What is a Peak Season Surcharge? A PSS is an additional charge carriers
+may apply during periods of high demand or constrained capacity.
+Applicability and amount vary by carrier, route, and time.
+
+What is total landed cost? The overall cost of getting goods to the
+buyer’s specified destination and making them available for use or sale.
+It can include product cost, freight, insurance, customs duties, taxes,
+brokerage, handling, and other delivery-related charges.
+
+Freight cost versus total landed cost Freight cost is transportation and
+related freight-service charges. Total landed cost is broader and can
+include product value, freight, insurance, duties, taxes, customs fees,
+handling, and other costs.
+
+Why should a freight quote show inclusions and exclusions? A quote
+should state route, mode, equipment, cargo assumptions, currency,
+validity, transit estimate, included services, excluded services,
+surcharges, free time if relevant, and conditions. This supports fair
+comparison and avoids misunderstandings.
+
+============================================================ 6.
+DEMURRAGE AND DETENTION
+============================================================
+
+What is demurrage? In common container-shipping usage, demurrage is a
+charge that may apply when a container remains inside a port or terminal
+beyond the allowed free time. The exact definition and charging point
+depend on the carrier tariff and contract.
+
+What is detention? In common container-shipping usage, detention is a
+charge that may apply when a carrier’s container is kept outside the
+port or terminal beyond allowed free time before it is returned.
+Contractual definitions can vary.
+
+Demurrage versus detention Demurrage commonly relates to time a
+container stays inside the terminal beyond free time. Detention commonly
+relates to time the container is outside the terminal beyond free time
+before return. Check the carrier tariff because terminology and combined
+charging structures vary.
+
+What is free time? The period allowed by a carrier or terminal before
+certain demurrage, detention, or storage charges begin. Duration, start
+event, calendar-day rules, and charges depend on carrier, terminal,
+contract, and route.
+
+How can companies reduce demurrage and detention? Prepare customs
+documents early, arrange truck and warehouse capacity, monitor vessel
+arrival and container availability, schedule timely pickup and return,
+track free-time expiry, resolve holds quickly, and negotiate suitable
+free-time terms where possible.
+
+Are demurrage and terminal storage always the same? No. Demurrage and
+terminal storage can be separate charges depending on port, terminal,
+carrier, and contract. Check the invoice and applicable tariff.
+
+============================================================ 7. PORTS
+AND CONGESTION
+============================================================
+
+What is port congestion? Port congestion occurs when demand for port or
+terminal services exceeds available capacity, causing vessels,
+containers, trucks, or cargo operations to wait longer than normal.
+
+What causes port congestion? High cargo volumes, labor shortages or
+disputes, equipment breakdowns, limited berth capacity, severe weather,
+customs delays, inland transport bottlenecks, vessel bunching, and
+operational disruption.
+
+How does port congestion affect delivery time? It can increase vessel
+waiting time, berth delays, container dwell time, truck queues, and
+cargo handling time. This can extend total transit time and make
+delivery schedules less reliable.
+
+How can companies manage port-related delays? Monitor carrier and
+terminal updates, allow schedule buffers, prepare customs documents
+early, coordinate trucking and warehouses, consider alternative ports or
+routes where practical, and communicate revised delivery estimates.
+
+What is vessel waiting time? The time a vessel spends waiting for a
+berth or port service rather than carrying out the relevant port
+operation. It can be an indicator of congestion.
+
+What is container dwell time? The period a container remains at a
+terminal or port facility before it is moved out or otherwise processed.
+Definitions and measurement points vary by port.
+
+============================================================ 8. WEATHER
+AND ROUTE RISK
+============================================================
+
+How does bad weather affect shipping routes? Severe weather can force
+vessels or aircraft to slow down, change route, wait, or avoid affected
+areas. It can disrupt port operations, cargo handling, and transit-time
+reliability.
+
+What are common weather-related shipping risks? Tropical cyclones,
+strong winds, high waves, fog, heavy rainfall, flooding, extreme
+temperatures, ice, and poor visibility. Relevant hazards depend on mode
+and route.
+
+What is route optimization? Selecting a suitable route by considering
+distance, transit time, cost, capacity, service requirements, safety,
+and operational constraints. The shortest route is not always best.
+
+Why is route optimization important? It helps balance transport cost,
+delivery time, reliability, fuel use, and risk, and can help avoid known
+disruptions where reliable data is available.
+
+How can storms affect cargo delivery? Storms can delay vessel departures
+and arrivals, close ports, interrupt loading or unloading, damage
+infrastructure, and create safety risks. Operators may reroute or
+suspend operations.
+
+What is a route risk assessment? Identifying hazards along a proposed
+route and evaluating their likelihood and potential impact. It may
+consider weather, security, congestion, infrastructure, regulations, and
+service reliability.
+
+What data is needed for weather-risk analysis? Potential inputs include
+forecast conditions, wind speed, wave height, visibility, rainfall,
+storm warnings, port status, route coordinates, vessel characteristics,
+and planned departure and arrival times. Data should be time-stamped and
+from reliable providers.
+
+============================================================ 9. MARINE
+INSURANCE ============================================================
+
+What is marine insurance? Insurance designed to cover specified risks
+associated with ships, cargo, and marine transport. Cargo insurance
+protects the insured party’s interest in goods during an insured
+transit, subject to policy terms, exclusions, limits, and conditions.
+
+Why is cargo insurance important? It can protect the insured’s financial
+interest if covered loss or damage occurs during transit. Carrier
+liability may be limited by law or contract and may not equal the full
+value of the goods.
+
+What can cargo insurance cover? Depending on the policy, it may cover
+specified physical loss or damage during an insured transit. Coverage
+varies. Review policy wording, insured value, route, conveyance,
+exclusions, deductibles, and claims conditions.
+
+What is not automatically covered? Policies may exclude or limit
+particular losses, such as certain types of delay, inherent vice,
+inadequate packing, ordinary leakage or wear, war, strikes, or other
+specified risks. The actual policy wording controls.
+
+Cargo insurance versus carrier liability Cargo insurance is a separate
+insurance contract covering the insured’s interest for specified risks.
+Carrier liability is the carrier’s legal or contractual responsibility
+for loss or damage, which may be limited and subject to defenses and
+claim procedures.
+
+What information may be needed for cargo insurance? Cargo description,
+value, packaging, route, mode, conveyance, shipment dates, claims
+history, and requested coverage. The insurer or broker determines
+requirements.
+
+What should be done after cargo damage? Take reasonable steps to prevent
+further loss, record condition with photographs and documents, notify
+carrier and insurer promptly, preserve packaging where appropriate, and
+follow policy and contract claim procedures. Time limits may apply.
+
+============================================================ 10. TRADE
+FINANCE ============================================================
+
+What is trade finance? Financial products and arrangements supporting
+domestic and international trade. They can help manage payment risk,
+working-capital needs, and the timing gap between shipment and payment.
+
+What is a Letter of Credit (LC)? A bank’s undertaking, issued at an
+applicant’s request, to pay a beneficiary when the beneficiary presents
+documents that comply with the LC’s terms and conditions. Banks deal
+with documents, not the physical goods themselves.
+
+How does a Letter of Credit protect an exporter? It can reduce the
+exporter’s non-payment risk by providing a bank undertaking to pay when
+the exporter presents required complying documents within stated
+conditions and deadlines. Payment is not automatic: discrepancies or
+non-compliant documents can cause refusal or delay.
+
+Who is the applicant under an LC? Usually the buyer or importer who asks
+a bank to issue the LC in favor of the seller or exporter.
+
+Who is the beneficiary under an LC? The party in whose favor the LC is
+issued, usually the seller or exporter who may receive payment by
+presenting complying documents.
+
+What is a Bill of Exchange? A written unconditional order, signed by one
+party, directing another party to pay a specified sum to a specified
+person or to that person’s order, on demand or at a fixed or
+determinable future time, subject to applicable law.
+
+What is documentary collection? A payment method in which banks handle
+shipping and commercial documents according to collection instructions.
+Banks generally do not provide the same payment undertaking as under a
+Letter of Credit.
+
+Letter of Credit versus documentary collection Under an LC, an issuing
+bank undertakes to pay against presentation of complying documents,
+subject to LC terms and applicable rules. In documentary collection,
+banks act as intermediaries to present documents and collect payment or
+acceptance, but generally do not guarantee that the buyer will pay.
+
+What is trade credit? An arrangement in which a seller allows a buyer to
+pay for goods or services at a later agreed date. It can support the
+buyer’s cash flow but creates payment exposure for the seller.
+
+============================================================ 11.
+FREIGHTQUOTE AI AND COMMON FREIGHT KPIs
+============================================================
+
+Scope note: These are generic definitions. The actual availability,
+calculations, data sources, and behavior of each FreightQuote AI module
+must be confirmed in the deployed application and its technical
+documentation.
+
+What is FreightQuote AI? FreightQuote AI is the name of a
+freight-focused application intended to support freight workflows and
+information access. Depending on deployment configuration, it may
+combine operational modules, agent workflows, knowledge retrieval,
+analytics, and AI-assisted responses. It should claim only capabilities
+that are actually enabled and connected.
+
+What does a Route AI agent do? A route-planning agent may evaluate route
+options using origin, destination, transport mode, transit time, cost,
+and risk. Recommendations should use available route data and stated
+constraints; it should not invent live schedules or conditions.
+
+What is the purpose of a Spot Quotes module? A spot-quote module
+supports requesting, comparing, or managing one-time freight price
+offers for a particular shipment. A useful quote identifies route, mode,
+equipment, cargo details, currency, charges, validity period, transit
+estimate, and exclusions where available.
+
+What is a carrier? A company that undertakes transport of goods by sea,
+air, road, rail, or another mode. A freight forwarder may arrange
+transport using one or more carriers.
+
+What is an approval workflow? A workflow that routes a proposed action,
+quote, rate, or decision to an authorized person for review before it is
+finalized or executed. Approval rules should identify approver, status,
+timestamp, and audit trail.
+
+What is an audit log? A chronological record of relevant system or user
+actions. It may record who performed an action, what happened, when it
+happened, and the result. Access should be controlled and records
+protected from unauthorized alteration.
+
+What is a Digital Twin in logistics? A digital representation of a
+physical asset, process, or system updated using data. It may represent
+a shipment, vehicle, container, warehouse, or supply-chain process.
+Usefulness depends on input-data accuracy, timeliness, and completeness.
+
+What is ETA? ETA means Estimated Time of Arrival. It is a forecast of
+when a vessel, vehicle, aircraft, or shipment is expected to arrive. It
+can change because of weather, congestion, schedule changes, operational
+delays, and other events.
+
+What is transit time? The time taken for a shipment to move between
+defined points. Specify whether the estimate includes origin handling,
+port waiting, customs clearance, transshipment, and final delivery.
+
+What is on-time delivery (OTD)? A performance measure comparing actual
+delivery time with the agreed or planned delivery date or time window.
+The calculation must define the delivery event and tolerance window.
+
+What is average transit time? The arithmetic mean of measured transit
+durations for a defined group of shipments and period. State the sample
+size and measurement boundaries.
+
+What is quote turnaround time? Elapsed time between a defined
+quote-request event and the response or quote-completion event. Define
+the start and end events consistently.
+
+What is freight cost per unit? Freight expenditure divided by a defined
+unit, such as container, shipment, kilogram, ton, or cubic meter. State
+the unit and included cost components.
+
+What is a service-level agreement (SLA)? An agreement defining
+service-performance commitments, which may include response times,
+delivery performance, availability, escalation procedures, and remedies.
+Measures and targets depend on the agreement.
+
+What is a shipment exception alert? A notification that a shipment or
+process may be outside its expected plan or threshold. Examples include
+a delayed milestone, missing document, temperature excursion, or risk
+warning. An alert should identify its trigger, timestamp, source, and
+next action where available.
+
+What is a risk score? A numerical or categorical estimate of risk
+generated from defined inputs and a specified method. Its scale,
+thresholds, meaning, and limitations should be documented. It is not a
+guarantee or substitute for human review.
+
+What is data freshness? How recently information was collected or
+updated. Decisions based on schedules, rates, weather, and port status
+should consider the timestamp and source.
+
+What is a knowledge-base passage? A section of source content extracted
+or divided into smaller units for retrieval. A retrieval system searches
+these passages for information relevant to a user’s question.
+
+What is RAG? Retrieval-Augmented Generation (RAG) retrieves relevant
+information from a knowledge source and uses it as context for
+generating an answer. Quality depends on document quality, chunking,
+indexing, retrieval, and answer generation.
+
+What is BM25? BM25 is a lexical information-retrieval ranking method. It
+scores documents based on query terms and their distribution. It can
+work without dense vector embeddings and is useful for matching
+important words and phrases.
+
+What are dense embeddings? Dense embeddings are numerical vector
+representations of text. They can retrieve semantically similar passages
+even when query and document wording differ. Effectiveness depends on
+the embedding model and index configuration.
+
+What is a cross-encoder reranker? A cross-encoder reranker evaluates a
+query and candidate passage together and reorders candidates by
+estimated relevance. It can improve ranking but adds computational cost
+and latency.
+
+Why might Copilot say no document was found? The knowledge base may lack
+relevant content; wording may differ from indexed terminology; retrieval
+may not surface the relevant passage; or results may fail a relevance
+threshold. Inspect indexed documents and retrieved passages for the
+query.
+
+Why might a database question have no numerical answer? The relevant
+table or records may be absent, filters may return no rows, the
+requested metric may not be stored, or the query may not map to the
+correct fields. The system should not invent values.
+
+============================================================ 12. FIFTY
+RETRIEVAL TEST QUESTIONS
+============================================================
+
+Use these questions after ingestion. Expected knowledge is included to
+make evaluation easier.
+
+1.  What are Incoterms? — ICC trade rules defining buyer/seller
+    responsibilities for delivery, risk, costs, and formalities.
+2.  Explain FOB in simple words. — Seller places goods on board at named
+    shipment port; risk transfers on board; buyer generally arranges
+    main sea freight.
+3.  Difference between FOB and CIF? — Both transfer risk on board at
+    shipment; under CIF seller also pays freight to destination and
+    obtains required insurance.
+4.  Who is responsible for freight charges under EXW? — Buyer generally
+    arranges and pays transport from named place.
+5.  What are seller responsibilities under DDP? — Seller delivers to
+    named destination and handles export/import formalities and
+    applicable duties/taxes, subject to rule and contract.
+6.  What is an HS code? — Product classification under the WCO
+    Harmonized System; countries may add digits beyond the international
+    six-digit level.
+7.  Why are HS codes important? — Classification supports customs
+    duties, controls, declarations, and trade statistics.
+8.  How do I identify the correct HS code? — Examine material, function,
+    composition, and use; apply classification rules and consult
+    national tariff schedule or customs authority.
+9.  What is customs clearance? — Submit declarations and documents,
+    complete checks, pay applicable duties/taxes, and obtain release
+    authorization.
+10. What happens if an incorrect HS code is declared? — Possible
+    reassessment, penalties, inspection, delay, or amended declaration
+    depending on local law and circumstances.
+11. What is a Bill of Lading? — Sea-transport document that may be a
+    cargo receipt, evidence of carriage contract, and document of title
+    depending on form and law.
+12. Purpose of a commercial invoice? — Records sale details, parties,
+    goods, and value; used in customs and valuation.
+13. What is a packing list? — Describes packages, contents, marks,
+    dimensions, and weights.
+14. What is a Certificate of Origin? — Certifies goods’ origin under
+    applicable origin rules.
+15. Difference between Bill of Lading and Air Waybill? — B/L is used for
+    sea transport and may be negotiable; AWB is used for air transport
+    and is generally non-negotiable.
+16. Different types of shipping containers? — Dry, reefer, open-top,
+    flat-rack, and specialized equipment.
+17. Difference between FCL and LCL? — FCL is a container booking for one
+    shipper’s cargo; LCL consolidates multiple shippers’ cargo.
+18. What is a reefer container? — Refrigerated container for
+    temperature-sensitive cargo.
+19. Which container is suitable for oversized cargo? — Flat-rack or
+    open-top may be suitable depending on dimensions, weight, and
+    loading requirements.
+20. What factors affect international freight rates? — Route, mode,
+    distance, cargo size/weight, capacity, demand, fuel, seasonality,
+    equipment, congestion, and surcharges.
+21. What is a freight surcharge? — Additional charge for a specified
+    cost or risk not fully included in base rate.
+22. What is BAF in shipping? — Bunker Adjustment Factor, a fuel-related
+    surcharge used in some rate structures.
+23. Difference between freight cost and total landed cost? — Freight
+    cost is transport-related; landed cost can include goods value,
+    insurance, duties, taxes, brokerage, and handling.
+24. Why do freight rates change frequently? — Supply/demand, fuel,
+    capacity, route disruption, seasonality, port conditions, and
+    carrier pricing.
+25. What is demurrage? — Commonly, charge for keeping a container at
+    port/terminal beyond allowed free time.
+26. What is detention? — Commonly, charge for keeping a carrier’s
+    container outside terminal beyond allowed free time before return.
+27. Difference between demurrage and detention? — Demurrage commonly
+    concerns time inside terminal; detention commonly concerns time
+    outside before return. Check carrier tariff.
+28. How can companies reduce demurrage charges? — Prepare documents,
+    arrange pickup, monitor free time, coordinate transport, and return
+    equipment promptly.
+29. What is port congestion? — Demand for port/terminal capacity exceeds
+    available capacity, creating delays.
+30. How does port congestion affect delivery time? — Increases vessel
+    waiting, berth, container dwell, truck, and cargo-handling time.
+31. What causes delays at seaports? — High volumes, labor shortages,
+    equipment breakdown, weather, customs delays, limited berth
+    capacity, and inland bottlenecks.
+32. How can companies manage port-related delays? — Monitor updates, add
+    schedule buffers, prepare documents, coordinate
+    transport/warehouses, and assess alternatives.
+33. How does bad weather affect shipping routes? — Can force slower
+    travel, rerouting, waiting, port closures, and handling disruption.
+34. What is a weather-related shipping risk? — Hazard such as cyclone,
+    strong wind, high waves, fog, flooding, extreme temperature, or ice.
+35. Why is route optimization important? — Balances cost, time,
+    reliability, safety, capacity, and operational constraints.
+36. How can storms affect cargo delivery? — Delay departures/arrivals,
+    close ports, interrupt handling, and create safety risks.
+37. What is marine insurance? — Insurance for specified risks involving
+    ships, cargo, and marine transport.
+38. Why is cargo insurance important? — Can protect insured’s financial
+    interest against covered cargo loss or damage.
+39. What does marine insurance generally cover? — Depends on policy;
+    cargo policies may cover specified physical loss/damage during
+    insured transit, subject to exclusions.
+40. Difference between cargo insurance and carrier liability? — Cargo
+    insurance is a separate policy; carrier liability is carrier’s
+    legal/contractual responsibility and may be limited.
+41. What is a Letter of Credit? — Bank undertaking to pay beneficiary
+    against presentation of documents complying with LC terms.
+42. What is trade finance? — Financial products supporting trade
+    payments, working capital, and payment-risk management.
+43. What is a Bill of Exchange? — Signed written unconditional order
+    directing another party to pay a specified sum on demand or at a
+    specified future time, subject to law.
+44. How does a Letter of Credit protect an exporter? — Can reduce
+    non-payment risk through bank undertaking if exporter presents
+    complying documents within LC terms and deadlines.
+45. What is the purpose of FreightQuote AI? — Freight-focused
+    application; describe only capabilities verified in deployed system.
+46. What does Route AI agent do? — May compare route options using
+    available cost, time, mode, risk, and constraint data; do not invent
+    live information.
+47. Purpose of Spot Quotes module? — Supports requesting, comparing, or
+    managing one-time freight price offers.
+48. How does a system identify freight risk? — May evaluate defined
+    signals such as weather, congestion, route conditions, shipment
+    milestones, and operational exceptions; verify actual system
+    inputs/model.
+49. What is the role of a Digital Twin? — Digital representation of an
+    asset or process updated using data to support monitoring or
+    analysis.
+50. Purpose of an approval workflow? — Sends proposed action or decision
+    to an authorized person for review before finalization.
+
+============================================================ 13. RAG
+INGESTION AND VALIDATION CHECKLIST
+============================================================
+
+1.  Upload this document through AI Copilot > Knowledge Base, or ingest
+    it through the RAG notebook.
+2.  Confirm ingestion completes successfully.
+3.  Confirm the document appears in the knowledge-base document list.
+4.  Search exact phrases such as “What is demurrage?” and “What is a
+    Letter of Credit?”
+5.  Inspect returned passages. They should contain the relevant
+    definitions in this document.
+6.  Ask the same questions in Copilot chat.
+7.  Confirm answers are grounded in retrieved passages and do not invent
+    rates, live schedules, or shipment figures.
+8.  Test paraphrases such as “Explain detention in simple words” and
+    “How is detention different from demurrage?”
+9.  Record successful retrievals, failed retrievals, response latency,
+    and unanswered questions.
+10. If search finds the passage but Copilot still says no document was
+    found, investigate the retrieval-to-answer pipeline and relevance
+    threshold rather than repeatedly uploading the same document.
+11. If a question requests live or customer-specific numbers, connect or
+    populate the appropriate operational database. This reference
+    document cannot supply those numbers.
+
+END OF DOCUMENT

@@ -1,0 +1,5 @@
+﻿services:
+  freightquote:
+    environment:
+      AI_MODE: "auto"
+    gpus: all
