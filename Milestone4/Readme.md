@@ -1,182 +1,91 @@
-# FreightQuote AI – Intelligent Freight Operations Platform
+🚢 FreightQuote AI – Agentic AI for Maritime Freight Pricing and Route Optimization
+📌 Project Overview
+FreightQuote AI is an Agentic AI-powered maritime logistics platform designed to improve freight pricing, shipping route optimization, vessel monitoring, and shipment management.
 
-## 1. Project Overview
+The platform integrates multiple intelligent AI agents, machine learning models, predictive analytics, and real-time data processing to support smarter maritime logistics decisions.
 
-FreightQuote AI is an AI-assisted freight operations platform designed to simplify and support logistics and freight management activities. It brings multiple freight-related tools together in a centralized web application.
+It provides an integrated solution for freight rate prediction, route planning, weather monitoring, customs compliance, risk assessment, and automated alerts.
 
-The platform provides features for route analysis, freight quotations, carrier operations, weather-risk monitoring, customs-related activities, and operational reporting. It also includes an **AI Copilot** that helps users find answers to freight and logistics-related questions using a curated knowledge base.
+🎯 Key Features
+Intelligent Freight Pricing: Predict freight costs and analyze pricing trends.
+Route Optimization: Identify efficient shipping routes and alternative routes.
+Vessel Tracking: Monitor vessel movements and shipment progress.
+Weather Monitoring: Analyze weather conditions and identify potential shipping risks.
+Customs Compliance: Verify shipping documentation and customs requirements.
+Agentic AI Copilot: Answer user queries and assist with logistics-related decisions.
+Digital Twin Simulation: Perform scenario-based analysis and evaluate operational risks.
+Automated Alerts: Generate notifications for important operational events.
+Reports and Analytics: Generate reports and analyze logistics performance.
+🤖 Agentic AI Architecture
+The platform uses specialized AI agents to handle different operational tasks.
 
-The main objective is to provide a centralized platform that improves access to freight information, supports operational decision-making, and reduces the effort involved in handling routine freight-related queries.
+Agent	Responsibility
+Route Agent	Shipping route optimization
+Weather Agent	Weather monitoring and risk assessment
+Pricing Agent	Freight price prediction
+Customs Agent	Customs documentation and compliance
+Margin Agent	Profit margin analysis
+Document Agent	Document and PDF report generation
+Alert Agent	Notifications and automated alerts
+🛠️ Technologies Used
+Programming Language: Python
+Backend: FastAPI, Uvicorn
+Machine Learning: Scikit-learn
+AI Models: Qwen2.5, NLLB-200
+AI Framework: LangGraph
+Data Processing: Pandas, NumPy, SciPy
+Database: SQLite
+Visualization: Matplotlib, ECharts, Leaflet
+Deployment: Docker, Google Colab
+Other Libraries: Transformers, Sentence Transformers, ReportLab
+🐳 Docker Deployment
+The application was also containerized and executed using Docker.
 
-## 2. Key Features
-
-### AI Copilot
-
-The AI Copilot acts as a knowledge assistant for freight and logistics operations.
-
-- Answers questions related to shipping, Incoterms, customs, documentation, and container operations.
-- Uses a curated question-answer dataset and freight-domain knowledge base.
-- Applies BM25-based retrieval and Retrieval-Augmented Generation (RAG) to find relevant information.
-- Distinguishes between related freight concepts, such as demurrage and detention.
-- Avoids generating unsupported live freight rates when verified real-time data is unavailable.
-
-### Freight Operations Modules
-
-The platform includes different modules to support freight operations:
-
-| Module               | Purpose                                        |
-| -------------------- | ---------------------------------------------- |
-| Route AI Agent       | Supports freight route analysis.               |
-| Spot Quotes Agent    | Supports freight quotation workflows.          |
-| Carriers Agent       | Provides carrier-related functionality.        |
-| Weather Risk Agent   | Supports weather-risk monitoring.              |
-| Margin Agent         | Supports freight margin analysis.              |
-| Customs Agent        | Supports customs-related operations.           |
-| Digital Twin         | Provides a digital view of freight operations. |
-| Approvals            | Supports operational approval workflows.       |
-| Reports and Insights | Presents operational reports and insights.     |
-| Notifications        | Displays relevant operational notifications.   |
-| Command Center       | Provides a centralized operational view.       |
-
-### Authentication and Dashboard
-
-- User login and authentication.
-- Role-Based Access Control (RBAC).
-- Centralized dashboard with module navigation.
-- Responsive user interface.
-- Light and dark themes.
-
-## 3. AI Copilot – Knowledge and Retrieval Workflow
-
-The AI Copilot uses freight-specific knowledge to provide relevant answers to user queries.
-
-Its knowledge system includes:
-
-- **Teaching Dataset:** 270 curated question-answer examples covering freight-related topics and application-specific questions.
-- **Knowledge Base:** A document containing additional freight-domain information.
-- **Knowledge Import:** A script that imports the teaching data into the application's persistent knowledge store.
-- **Retrieval System:** BM25 and RAG-based retrieval to identify relevant information for a user's question.
-- **Regression Testing:** Test cases that check whether important questions return appropriate answers.
-
-**Important:** The current implementation uses retrieval-based knowledge tuning. It does not update the underlying neural-network model weights.
-
-## 4. Technology Stack
-
-| Category         | Technologies                   |
-| ---------------- | ------------------------------ |
-| Backend          | Python, FastAPI                |
-| Frontend         | HTML, CSS, JavaScript          |
-| Database         | SQLite                         |
-| Authentication   | JWT, Role-Based Access Control |
-| Data Processing  | NumPy, Pandas                  |
-| AI and Retrieval | BM25, RAG, Scikit-learn        |
-| Visualization    | ECharts, Leaflet               |
-| Deployment       | Docker, Docker Compose         |
-
-## 5. My Contribution
-
-Contributed to the Copilot knowledge integration, Docker configuration and deployment, and application testing as part of the team.
-
-- Prepared and integrated the freight-domain teaching dataset and knowledge base, and worked on improving Copilot retrieval.
-- Configured the Dockerfile and Docker Compose setup, built the application image, and ran the application locally.
-- Integrated updated frontend files provided by a teammate and performed application and Copilot testing.
-
-## 6. Project Setup and Installation
-
-### Prerequisites
-
-Install the following before running the application:
-
-- Docker Desktop
-- Docker Compose
-- Git
-
-### Step 1: Clone the Repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-### Step 2: Navigate to the Project Folder
-
-```bash
-cd FreightQuote_AI_Corrected_Files
-```
-
-### Step 3: Build and Start the Application
-
-```bash
-docker compose up -d --build
-```
-
-This command builds the Docker image and starts the application services.
-
-### Step 4: Verify the Container Status
-
-```bash
-docker compose ps
-```
-
-To view application logs:
-
-```bash
-docker compose logs -f
-```
-
-### Step 5: Access the Application
-
-Open the following address in your browser:
-
-```text
+Build Docker Image
+docker build -t freightquote-ai .
+Run Docker Container
+docker run -d -p 8000:8000 --name freightquote-ai freightquote-ai
+Verify Running Container
+docker ps
+Access the Application
 http://localhost:8000
-```
+📸 Application Screenshots
+The following screenshots demonstrate the user interface and major functionalities of FreightQuote AI.
 
-## 7. Initialize Copilot Knowledge
+Add your screenshots inside a folder named screenshots in your GitHub repository.
 
-After starting the application, initialize the Copilot teaching data and knowledge base using:
+1. Login page
+login
 
-```bash
-docker compose exec freightquote python fine_tune_copilot.py
-```
+2. Teach copilot
+Teach_copilot
 
-This script imports the curated question-answer examples into the persistent teaching store and integrates the knowledge into the retrieval system.
+3. AI copilot
+AI_Copilot
 
-## 8. Run Copilot Regression Tests
+4. Tuned answer
+AI_Copilot
 
-Execute the following command to test the Copilot retrieval functionality:
+5. Copilot Insights
+copilot_insights
 
-```bash
-docker compose exec freightquote python fine_tune_tests.py
-```
+6. Docker
+Docker
 
-The regression tests cover:
+🚀 Project Outcome
+FreightQuote AI demonstrates the integration of Agentic AI, Machine Learning, and modern backend technologies to address challenges in maritime logistics.
 
-- Bill of Lading information retrieval.
-- Demurrage and detention definitions.
-- Difference between demurrage and detention.
-- HS code-related questions.
-- Freight-domain question matching.
-- Handling requests for unavailable live freight rates.
+The platform aims to simplify freight pricing, improve shipping route decisions, enhance operational visibility, and support intelligent logistics management through automated AI-powered assistance.
 
-## 9. Limitations
+👥 Project Collaborators
+The project was developed collaboratively, with each team member contributing to different modules, integrations, and functionalities.
 
-- Real-time freight rates require integration with verified freight-rate data sources.
-- Live carrier schedules and shipment tracking depend on external data integrations.
-- The knowledge base primarily provides predefined freight-domain information.
-- Operational recommendations should be verified before being used for actual freight decisions.
-
-## 10. Future Enhancements
-
-- Integration with real-time freight-rate APIs.
-- Live shipment and carrier tracking.
-- Improved route optimization capabilities.
-- Expansion of the freight-domain knowledge base.
-- Enhanced predictive analytics and operational risk monitoring.
-
-## Project Information
-
-- **Project Name:** FreightQuote AI
-- **Project Type:** Team Project
+S.No	Collaborator Name	Role / Responsibility
+1	Gollapelli Harika	Docker implementation, system integration, and bringing Milestone 4 to its final stage.
+2	Chetana Kulkarni	Docker implementation and identifying 200+ questions that the Copilot could not initially answer, followed by incorporating them into its knowledge base.
+3	Yesaswi Sushma Peela	User Interface (UI) design and development.
+4	Sneha Tripathi	Model fine-tuning and performance improvement.
+5	Alisetti Ranga Triveni	Project presentation (PPT) preparation.
 - **Domain:** Freight Operations, Logistics and AI-Assisted Decision Support
 - **Deployment:** Docker and Docker Compose
 
