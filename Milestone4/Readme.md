@@ -1,58 +1,87 @@
-🚢 FreightQuote AI – Agentic AI for Maritime Freight Pricing and Route Optimization
-📌 Project Overview
+# 🚢 FreightQuote AI – Agentic AI for Maritime Freight Pricing and Route Optimization
+
+## 📌 Project Overview
+
 FreightQuote AI is an Agentic AI-powered maritime logistics platform designed to improve freight pricing, shipping route optimization, vessel monitoring, and shipment management.
 
 The platform integrates multiple intelligent AI agents, machine learning models, predictive analytics, and real-time data processing to support smarter maritime logistics decisions.
 
 It provides an integrated solution for freight rate prediction, route planning, weather monitoring, customs compliance, risk assessment, and automated alerts.
 
-🎯 Key Features
-Intelligent Freight Pricing: Predict freight costs and analyze pricing trends.
-Route Optimization: Identify efficient shipping routes and alternative routes.
-Vessel Tracking: Monitor vessel movements and shipment progress.
-Weather Monitoring: Analyze weather conditions and identify potential shipping risks.
-Customs Compliance: Verify shipping documentation and customs requirements.
-Agentic AI Copilot: Answer user queries and assist with logistics-related decisions.
-Digital Twin Simulation: Perform scenario-based analysis and evaluate operational risks.
-Automated Alerts: Generate notifications for important operational events.
-Reports and Analytics: Generate reports and analyze logistics performance.
-🤖 Agentic AI Architecture
+## 🎯 Key Features
+
+- **Intelligent Freight Pricing:** Predict freight costs and analyze pricing trends.
+- **Route Optimization:** Identify efficient shipping routes and alternative routes.
+- **Vessel Tracking:** Monitor vessel movements and shipment progress.
+- **Weather Monitoring:** Analyze weather conditions and identify potential shipping risks.
+- **Customs Compliance:** Verify shipping documentation and customs requirements.
+- **Agentic AI Copilot:** Answer user queries and assist with logistics-related decisions.
+- **Digital Twin Simulation:** Perform scenario-based analysis and evaluate operational risks.
+- **Automated Alerts:** Generate notifications for important operational events.
+- **Reports and Analytics:** Generate reports and analyze logistics performance.
+
+## 🤖 Agentic AI Architecture
+
 The platform uses specialized AI agents to handle different operational tasks.
 
-Agent	Responsibility
-Route Agent	Shipping route optimization
-Weather Agent	Weather monitoring and risk assessment
-Pricing Agent	Freight price prediction
-Customs Agent	Customs documentation and compliance
-Margin Agent	Profit margin analysis
-Document Agent	Document and PDF report generation
-Alert Agent	Notifications and automated alerts
-🛠️ Technologies Used
-Programming Language: Python
-Backend: FastAPI, Uvicorn
-Machine Learning: Scikit-learn
-AI Models: Qwen2.5, NLLB-200
-AI Framework: LangGraph
-Data Processing: Pandas, NumPy, SciPy
-Database: SQLite
-Visualization: Matplotlib, ECharts, Leaflet
-Deployment: Docker, Google Colab
-Other Libraries: Transformers, Sentence Transformers, ReportLab
-🐳 Docker Deployment
+| Agent | Responsibility |
+|-------|----------------|
+| Route Agent | Shipping route optimization |
+| Weather Agent | Weather monitoring and risk assessment |
+| Pricing Agent | Freight price prediction |
+| Customs Agent | Customs documentation and compliance |
+| Margin Agent | Profit margin analysis |
+| Document Agent | Document and PDF report generation |
+| Alert Agent | Notifications and automated alerts |
+
+## 🛠️ Technologies Used
+
+| Category | Technologies |
+|----------|-------------|
+| Programming Language | Python |
+| Backend | FastAPI, Uvicorn |
+| Machine Learning | Scikit-learn |
+| AI Models | Qwen2.5, NLLB-200 |
+| AI Framework | LangGraph |
+| Data Processing | Pandas, NumPy, SciPy |
+| Database | SQLite |
+| Visualization | Matplotlib, ECharts, Leaflet |
+| Deployment | Docker, Google Colab |
+| Other Libraries | Transformers, Sentence Transformers, ReportLab |
+
+## 🐳 Docker Deployment
+
 The application was also containerized and executed using Docker.
 
-Build Docker Image
-docker build -t freightquote-ai .
-Run Docker Container
-docker run -d -p 8000:8000 --name freightquote-ai freightquote-ai
-Verify Running Container
-docker ps
-Access the Application
-http://localhost:8000
-📸 Application Screenshots
-The following screenshots demonstrate the user interface and major functionalities of FreightQuote AI.
+### 1. Build Docker Image
 
-Add your screenshots inside a folder named screenshots in your GitHub repository.
+```bash
+docker build -t freightquote-ai .
+```
+
+### 2. Run Docker Container
+
+```bash
+docker run -d -p 8000:8000 --name freightquote-ai freightquote-ai
+```
+
+### 3. Verify Running Container
+
+```bash
+docker ps
+```
+
+### 4. Access the Application
+
+Open the following URL in your browser:
+
+```text
+http://localhost:8000
+```
+
+## 📸 Application Screenshots
+
+The following screenshots demonstrate the user interface and major functionalities of FreightQuote AI.
 
 1. Login
    <img width="1911" height="907" alt="login" src="https://github.com/user-attachments/assets/aa8c48eb-ac00-42c8-b024-2541c8119c7b" />
