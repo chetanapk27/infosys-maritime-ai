@@ -54,23 +54,17 @@ The following screenshots demonstrate the user interface and major functionaliti
 
 Add your screenshots inside a folder named screenshots in your GitHub repository.
 
-1. Login page
-login
+1. login
 
-2. Teach copilot
-Teach_copilot
+2. Teach_copilot
 
-3. AI copilot
-AI_Copilot
+3. AI_Copilot
 
-4. Tuned answer
-AI_Copilot
+4. System_Check
 
-5. Copilot Insights
-copilot_insights
+5. copilot_insights
 
 6. Docker
-Docker
 
 🚀 Project Outcome
 FreightQuote AI demonstrates the integration of Agentic AI, Machine Learning, and modern backend technologies to address challenges in maritime logistics.
